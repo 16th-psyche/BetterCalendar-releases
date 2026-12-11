@@ -7,9 +7,9 @@ calendar with a month view, an agenda and one-click meeting joins.
 
 ## Install
 
-1. Download `BetterCalendar-<version>.zip` from the
+1. Download `BetterCalendar-<version>.dmg` from the
    [latest release](https://github.com/16th-psyche/BetterCalendar-releases/releases/latest).
-2. Unzip it and move `BetterCalendar.app` to `/Applications`.
+2. Open it and drag **BetterCalendar** onto the **Applications** shortcut.
 3. The app isn't notarized, so macOS blocks the first launch. Open it once,
    then go to **System Settings → Privacy & Security** and click **Open Anyway**.
 
