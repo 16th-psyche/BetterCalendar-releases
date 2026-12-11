@@ -1,3 +1,5 @@
+<img src="icon.png" width="128" alt="BetterCalendar icon">
+
 # BetterCalendar releases
 
 Downloads and the update feed for **BetterCalendar**, a macOS menu-bar
